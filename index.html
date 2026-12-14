@@ -259,12 +259,16 @@
         <div class="poster-stage">
           <canvas id="posterCanvas" width="1080" height="1920"></canvas>
         </div>
-        <div class="small muted">选择海报皮肤（2 套免费 + 8 套 Pro 高定预览）：</div>
+        <div class="small muted">选择海报皮肤（2 套免费下载 + <b>点击任意 8 套 Pro 皮肤即可实时预览你的专属 4K 效果！</b>）：</div>
         <div id="skinGrid" class="skin-grid"></div>
         <div style="margin-bottom:10px;">
-          <span class="muted small">免费版长图附带底部来源角标 · <a href="#upgradeSection" style="color:var(--accent);font-weight:700;">升级 Pro 享 10 套无水印 4K 皮肤 →</a></span>
+          <span class="muted small" id="skinHintLine">免费版长图附带底部来源角标 · <a href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">¥9.90 解锁 6 合 1 年终全家桶（含 10 套无水印 4K 皮肤）→</a></span>
 </div>
         <button type="button" class="btn-gold full" id="btnDownloadPng">⬇️ 保存 9:16 高清长图 PNG（直接发朋友圈 / 小红书）</button>
+        <div id="proSkinUnlockWrap" style="display:none;margin-top:8px;">
+          <a id="btnUnlockProSkin" class="btn-crimson full" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener">🔓 ¥9.90 立即解锁无水印 4K 原图 + 6 合 1 年终全家桶（免登录微信/支付宝秒下）→</a>
+          <button type="button" class="btn-secondary full" id="btnBackToFreeSkin" style="margin-top:8px;padding:8px 12px;font-size:0.82rem;">切回免费皮肤保存 PNG</button>
+        </div>
       </section>
     </div>
 
@@ -293,10 +297,19 @@
     <section id="upgradeSection" class="card upgrade-card">
       <div class="upgrade-head">
         <div>
-          <span class="pill-gold">⚡ 2026 年终限时特惠 · 微信 / 支付宝 / Stripe 即买即下</span>
-          <h2>解锁「账单体检官 2026」真·离线 Pro 版 &amp; 年终述职旗舰全家桶</h2>
+          <span class="pill-gold">⚡ 2026 年终限时特惠 · 无需注册登录 · 微信 / 支付宝扫码 3 秒自动下载</span>
+          <h2>解锁「账单体检官 2026」真·离线 Pro 版 &amp; ¥9.90 六合一年终全家桶</h2>
           <p class="muted">网页免费版适合快速体验与 1–2 个账单初探；微信每年必须导出 4 个季度 CSV，加上支付宝与信用卡，强烈推荐永久离线 Pro 完整包（免 Python，双击 HTML 即跑）：</p>
         </div>
+      </div>
+
+      <div style="margin-top:14px;padding:16px 18px;border-radius:14px;background:linear-gradient(135deg,rgba(220,38,38,0.22),rgba(229,193,123,0.18));border:2px solid rgba(245,216,150,0.75);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+        <div style="max-width:740px;">
+          <div style="font-size:0.8rem;font-weight:800;color:#fde047;letter-spacing:0.04em;">🔥 限量 50 份早鸟价 · 原价 ¥144 现仅需 ¥9.90（立省 93%）</div>
+          <div style="font-size:1.18rem;font-weight:900;color:#fff;margin:3px 0;">2026 年终效率全家桶 · 6 合 1 永久买断（All-Access Pass）</div>
+          <div style="font-size:0.85rem;color:#e2e8f0;">一次性带走 <b>账单体检官 2026 Pro（10 套无水印皮肤 + Excel 看板）</b> + <b>发票合合 Pro v2</b> + <b>SciPlot 45 套顶刊科研绘图</b> + <b>Vault / Dev Wrapped</b> + <b>RuleForge AI 套件</b>！无需注册登录，扫码 3 秒弹出 ZIP 下载。</div>
+        </div>
+        <a class="btn-gold" href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" style="white-space:nowrap;padding:13px 22px;font-size:0.96rem;">🔥 ¥9.90 拿下 6 合 1 全家桶 →</a>
       </div>
 
       <div class="pricing-grid">
@@ -345,8 +358,10 @@
 
       <div class="intl-tip">
         🌍 <strong>International buyers / 海外用户支付指引：</strong>
-        Checkout supports WeChat Pay, Alipay, and <strong>Stripe Credit/Debit Card (guest checkout, no account required)</strong>.
-        After clicking a buy button above, simply click <code>EN</code> at the top-right corner of Xiaostarfire to reveal Stripe Card checkout (displayed in CNY: ¥14.90 ≈ $2.20 / ¥29.90 ≈ $4.50).
+        Pay directly via <strong>Stripe Credit/Debit Card or Apple Pay (guest checkout, no account required)</strong> using our direct English checkout links:
+        <a href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/?lang=en" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;text-decoration:underline;">6-in-1 All-Access Pass (¥9.90 ≈ $1.50)</a> ·
+        <a href="https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/?lang=en" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;text-decoration:underline;">BillWrapped Pro (¥14.90 ≈ $2.20)</a> ·
+        <a href="https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/?lang=en" target="_blank" rel="noopener" style="color:#fde68a;font-weight:700;text-decoration:underline;">Flagship Pack (¥29.90 ≈ $4.50)</a>.
       </div>
     </section>
 
@@ -949,6 +964,7 @@
       });
 
       // 8. Footer Attribution (Mandatory on Free, Optional on Pro default OFF!)
+      const isLockedPreview = !IS_PRO && sk.tier === "pro";
       const showWm = IS_PRO ? (document.getElementById("chkWatermark") && document.getElementById("chkWatermark").checked) : true;
       ctx.textAlign = "center";
       if (showWm) {
@@ -960,7 +976,53 @@
         ctx.font = "600 22px 'Microsoft YaHei','PingFang SC',sans-serif";
         ctx.fillText("2026 PERSONAL FINANCIAL ARCHIVE  ·  STAY CLEAR, STAY WEALTHY", W / 2, 1838);
       }
+      if (isLockedPreview) {
+        ctx.save();
+        ctx.translate(W / 2, H / 2);
+        ctx.rotate(-Math.PI / 6);
+        // Subtle repeating preview grid stamps
+        ctx.fillStyle = "rgba(229, 193, 123, 0.16)";
+        ctx.font = "800 32px 'Microsoft YaHei','PingFang SC',sans-serif";
+        for (const dy of [-520, -260, 260, 520]) {
+          ctx.fillText("PRO 无水印 4K 预览 · BILLWRAPPED 2026", 0, dy);
+        }
+        // Crisp center diagonal ribbon
+        ctx.fillStyle = "rgba(11, 15, 25, 0.84)";
+        roundRect(ctx, -560, -64, 1120, 128, 22);
+        ctx.fill();
+        ctx.strokeStyle = "#f5d896";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+        ctx.fillStyle = "#fde047";
+        ctx.font = "900 40px 'Microsoft YaHei','PingFang SC',sans-serif";
+        ctx.fillText("PRO 无水印 4K 预览 · ¥9.90 解锁全家桶", 0, -6);
+        ctx.fillStyle = "#e2e8f0";
+        ctx.font = "600 24px 'Microsoft YaHei','PingFang SC',sans-serif";
+        ctx.fillText("微信/支付宝免登录秒下 · 含全部 10 套无水印皮肤 + 6 合 1 离线神器", 0, 38);
+        ctx.restore();
+      }
       ctx.textAlign = "left";
+    }
+
+    function updateDownloadButton() {
+      const sk = SKINS.find(s => s.id === state.skinId) || SKINS[0];
+      const locked = !IS_PRO && sk.tier === "pro";
+      const dlBtn = document.getElementById("btnDownloadPng");
+      const unlockWrap = document.getElementById("proSkinUnlockWrap");
+      const unlockLink = document.getElementById("btnUnlockProSkin");
+      const hintLine = document.getElementById("skinHintLine");
+      if (locked) {
+        dlBtn.disabled = true;
+        dlBtn.style.display = "none";
+        unlockWrap.style.display = "block";
+        unlockLink.textContent = `🔓 ¥9.90 解锁「${sk.name}」无水印 4K 原图 + 6 合 1 全家桶（免登录秒下）→`;
+        hintLine.innerHTML = `✨ 正在实时预览 Pro 专属皮肤 <b>「${sk.name}」</b> · 支付 ¥9.90 立即获得无水印离线版（免登录微信/支付宝 3 秒秒下）`;
+      } else {
+        dlBtn.disabled = false;
+        dlBtn.style.display = "inline-flex";
+        unlockWrap.style.display = "none";
+        hintLine.innerHTML = `免费版长图附带底部来源角标 · <a href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">¥9.90 解锁 6 合 1 年终全家桶（含 10 套无水印 4K 皮肤）→</a>`;
+      }
     }
 
     function renderSkins() {
@@ -975,14 +1037,16 @@
       }).join("");
       grid.querySelectorAll(".skin-btn").forEach(btn => {
         btn.onclick = () => {
-          if (btn.dataset.locked === "true") {
-            document.getElementById("statusBar").innerHTML = `✨「${SKINS.find(s=>s.id===btn.dataset.id).name}」为 Pro 离线完整版专属无水印皮肤（含 10 套 4K 高定皮肤 + 无限合并去重）。<a href="#upgradeSection" style="color:var(--accent);font-weight:700;">立即查看 ¥14.90 Pro 包 →</a>`;
-            document.getElementById("upgradeSection").scrollIntoView({ behavior: "smooth" });
-            return;
-          }
           state.skinId = btn.dataset.id;
+          const sk = SKINS.find(s => s.id === state.skinId) || SKINS[0];
+          if (btn.dataset.locked === "true") {
+            document.getElementById("statusBar").innerHTML = `✨ 已为您实时渲染 Pro 高定皮肤「<b>${sk.name}</b>」预览效果！<a href="https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">¥9.90 免登录立即解锁无水印 4K 原图 + 6 合 1 年终全家桶 →</a>`;
+          } else {
+            document.getElementById("statusBar").textContent = `✅ 已切换免费皮肤「${sk.name}」，可直接点击下方保存 1080×1920 高清长图 PNG。`;
+          }
           renderSkins();
           drawPoster();
+          updateDownloadButton();
         };
       });
     }
@@ -1071,6 +1135,11 @@
     document.getElementById("nickInput").oninput = () => drawPoster();
 
     document.getElementById("btnDownloadPng").onclick = () => {
+      const sk = SKINS.find(s => s.id === state.skinId) || SKINS[0];
+      if (!IS_PRO && sk.tier === "pro") {
+        updateDownloadButton();
+        return;
+      }
       drawPoster();
       const canvas = document.getElementById("posterCanvas");
       const dataUrl = canvas.toDataURL("image/png");
@@ -1080,6 +1149,16 @@
       a.click();
       document.getElementById("statusBar").textContent = "✅ 1080×1920 高清长图 PNG 已保存！欢迎发朋友圈 / 小红书晒出你的 2026 消费人格！";
     };
+
+    const backFreeBtn = document.getElementById("btnBackToFreeSkin");
+    if (backFreeBtn) {
+      backFreeBtn.onclick = () => {
+        state.skinId = SKINS[0].id;
+        renderSkins();
+        drawPoster();
+        updateDownloadButton();
+      };
+    }
 
     if (IS_PRO) {
       document.getElementById("chkDedup").onchange = (e) => { state.dedupEnabled = e.target.checked; computeMetrics(); renderUI(); };
@@ -1091,6 +1170,7 @@
 
     // Auto-init with skins & 1-click demo so first-time visitors see instant wow!
     renderSkins();
+    updateDownloadButton();
     document.getElementById("btnDemo").click();
   </script>
 </body>

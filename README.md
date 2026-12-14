@@ -37,10 +37,14 @@
 | **14 页高管黑金 2026 年终述职 PPTX（真可编辑）** | — | — | ✅（含原生图表 + STAR + OKR） |
 | **《50 句高情商述职 / 晋升 / 谈薪实战话术手册》** | — | — | ✅ |
 
-- 🔥 **获取 Pro 离线完整包（¥14.90 ≈ $2.20）**：[https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/)
-- 👑 **获取旗舰典藏全家桶（¥29.90 ≈ $4.50，含 14 页年终述职 PPTX）**：[https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/)
+- 🔥 **【最划算】2026 年终效率全家桶 6 合 1 永久买断（¥9.90 ≈ $1.50，原价 ¥144，含本品 Pro + 发票合合 v2 + SciPlot 45 套顶刊图等 6 大套件）**：[https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/](https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/)
+- 📦 **单独获取 Pro 离线完整包（¥14.90 ≈ $2.20）**：[https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/)
+- 👑 **单独获取旗舰典藏全家桶（¥29.90 ≈ $4.50，含 14 页年终述职 PPTX）**：[https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/)
 
-> 🌍 **International buyers**: Click **`EN`** at the top-right corner of the Xiaostarfire checkout page to pay via **Stripe Credit/Debit Card (guest checkout, no account required; prices displayed in CNY)**.
+> 🌍 **International buyers (Direct Stripe Card / Apple Pay Guest Checkout — no account needed)**:
+> - [6-in-1 All-Access Pass (~$1.50 USD)](https://xiaostarfire.com/creators/novadev-studio/products/novadev-2026-all-access-pass/?lang=en)
+> - [BillWrapped 2026 Pro (~$2.20 USD)](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-pro-v1/?lang=en)
+> - [BillWrapped 2026 Flagship (~$4.50 USD)](https://xiaostarfire.com/creators/novadev-studio/products/billwrapped-flagship-v1/?lang=en)
 
 ---
 
